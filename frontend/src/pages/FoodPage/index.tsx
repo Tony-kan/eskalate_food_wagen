@@ -74,7 +74,7 @@ const FoodPage = () => {
               <h1 className="text-start text-white text-2xl md:text-3xl font-extrabold">
                 Are you starving ?
               </h1>
-              <p className=" text-start mt-2 text-xs text-gray-300">
+              <p className=" text-start mt-2 text-xs text-gray-100">
                 Within a few clicks, find meals that are accessible near you.
               </p>
 
@@ -97,9 +97,11 @@ const FoodPage = () => {
                     placeholder="What would you like to eat today?"
                     className="w-full p-3 pl-10 border-2 border-gray-200 rounded-md focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent"
                   />
-                  <button className="flex items-center bg-red-400 text-white font-semibold rounded-md">
-                    <Search size={30} className="text-white" />
-                    <span className="text-md w-16">Find Meal</span>
+                  <button className="flex items-center text-center px-1 bg-red-400 text-white font-semibold rounded-md">
+                    <Search size={20} className="text-white" />
+                    <h1 className="text-sm h-12 w-18 text-center py-4">
+                      Find Meal
+                    </h1>
                   </button>
                 </div>
               </div>

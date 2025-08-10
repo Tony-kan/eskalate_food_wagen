@@ -9,7 +9,7 @@ const Header = ({ onAddFoodClick }: HeaderProps) => {
     <header className="bg-white shadow-md">
       <nav className="container mx-auto px-6 py-4 flex justify-between items-center">
         <div className="flex items-center space-x-0">
-          <img src="../public/logo.png" width={80} />
+          <img src="../public/logo.png" width={130} />
         </div>
         <button
           onClick={onAddFoodClick}
