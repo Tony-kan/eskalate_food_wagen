@@ -4,23 +4,24 @@ import {
   getAllfoods,
   updateFoodDetails,
   searchBoodByName,
-} from "../controllers/food.controller";
-
-// import {}
+  addNewFood,
+} from "../controllers/food.controller.js";
 
 const foodRouter = Router();
 
 //get food
-foodRouter.get("/foods");
+foodRouter.get("/", getAllfoods);
 
 //search
-foodRouter.get("foods/:id", searchBoodByName);
+foodRouter.get("/:name", searchBoodByName);
 
 //add food
-foodRouter.post("/foods", getAllfoods);
+foodRouter.post("/", addNewFood);
 
-foodRouter.put("/foods:/:id", updateFoodDetails);
+//update food details
+foodRouter.put("/:id", updateFoodDetails);
 
-foodRouter.delete("/foods/:id", deleteFood);
+//delete food
+foodRouter.delete("/:id", deleteFood);
 
 export default foodRouter;

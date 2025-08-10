@@ -13,7 +13,11 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.use("/foods", foodRouter);
+app.use("/api/foods", foodRouter);
+
+app.get("/", (req, res) => {
+  res.status(200).json({ message: "Food Service API is running!" });
+});
 
 initDb().then(() => {
   app.listen(PORT, () => {
