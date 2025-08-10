@@ -13,7 +13,7 @@ const FoodCard = ({ food, onEdit, onDelete }: FoodCardProps) => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <div className="relative rounded-lg overflow-hidden shadow-lg group">
+    <div className="relative rounded-sm overflow-hidden shadow-lg group">
       <img
         src={
           food.image_url || "https://via.placeholder.com/400x250?text=No+Image"
@@ -24,19 +24,16 @@ const FoodCard = ({ food, onEdit, onDelete }: FoodCardProps) => {
 
       <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-t from-black/80 via-black/20 to-transparent p-4 flex flex-col justify-end">
         <div className="text-white">
-          <h3 className="text-xl font-bold">{food.name}</h3>
-
-          <div className="mt-2 flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <img
-                src={
-                  food.restaurant_logo_url || "https://via.placeholder.com/32"
-                }
-                alt={food.restaurant_name}
-                className="w-8 h-8 rounded-full object-cover border-2 border-white"
-              />
-              <span className="font-semibold">{food.restaurant_name}</span>
-            </div>
+          {/* <h3 className="text-xl font-bold">{food.name}</h3> */}
+          <div className="flex items-center space-x-2">
+            <img
+              src={food.restaurant_logo_url || "https://via.placeholder.com/32"}
+              alt={food.restaurant_name}
+              className="w-10 h-10 rounded-sm object-cover border-2 border-white"
+            />
+            <span className="font-semibold">{food.name}</span>
+          </div>
+          <div className="mt-2 flex-col ml-10 items-center gap-4">
             <div className="flex items-center space-x-1 text-yellow-400">
               <Star size={18} fill="currentColor" />
               <span className="font-bold text-white">{food.rating}</span>
