@@ -5,7 +5,7 @@
 
 
 
-````markdown
+
 # FoodW Service API - Backend
 
 This is the backend service for the **A2SV Eskalate Full Stack Assessment Test**. It provides a RESTful API to manage food items, built with Node.js, Express, and Drizzle ORM connected to a PostgreSQL database.
@@ -99,7 +99,7 @@ All endpoints are prefixed with `/api`.
 | `DELETE`| `/foods/:id`                | Delete a food item by its ID.                       |
 
 ### Example `cURL` tests can be found in the `test_api.sh` script.
-````
+
 
 ---
 
@@ -107,7 +107,7 @@ All endpoints are prefixed with `/api`.
 
 
 
-````markdown
+
 # FoodWagen UI - Frontend
 
 This is the frontend application for the **A2SV Eskalate Full Stack Assessment Test**. It is a responsive single-page application (SPA) built with React, Vite, and TypeScript, designed to interact with the backend Food Service API.
@@ -203,4 +203,3 @@ src/
 ├── App.tsx       # Main application component with routing
 └── main.tsx      # Entry point of the application
 ```
-````
